@@ -1,0 +1,15 @@
+{
+  "name": "test-assessment-4-21-2026",
+  "version": "1.0.0",
+  "description": "Data-driven Playwright test suite with POM, fixtures, and .env config",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^16.4.0"
+  }
+}
